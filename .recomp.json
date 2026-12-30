@@ -1,0 +1,22 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "James Pond 3",
+  "wikidata": "Q2789389",
+  "system": "Genesis",
+  "type": "recomp",
+  "original": {
+    "region": "USA, Europe",
+    "serial": "GM T-50646 -00",
+    "sha1": "df7fca887e7988e24ab2d08b015c6db2902fe571",
+    "crc32": "26f64b2a",
+    "size": 2097152
+  },
+  "status": "released",
+  "targets": ["Windows", "Linux"],
+  "toolchain": "Segagenesisrecomp",
+  "approach": "Source-level static recompilation of the 68000 ROM to C, with a clean-room Genesis runner and SDL2 host",
+  "maintainers": [
+    { "name": "salmon85", "link": "https://github.com/salmon85/James-Pond-3-Recomp" }
+  ],
+  "notes": "ROM is not included: use the No-Intro dump James Pond 3 (USA, Europe).md (2 MB) as jp3.md next to the executable or AppImage. Windows zip and Linux AppImage are rebuilt on every master push as the rolling continuous release. Includes save states and an in-game trainer. Later areas and level completion are still being validated; one latent recompiler emitter edge case is open."
+}
